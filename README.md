@@ -1,6 +1,6 @@
 # 📚 Livraria - Banco de Dados
 
-Projeto de banco de dados de uma livraria, feito em dupla na faculdade.
+Projeto de banco de dados de uma livraria, feito em grupo na faculdade.
 
 ## 📁 Arquivos
 
@@ -14,8 +14,3 @@ Projeto de banco de dados de uma livraria, feito em dupla na faculdade.
 | `Projeto ERP Livraria CLS.docx (3).pdf`| Documentação do projeto | 
 
 
-## ▶️ Como usar
-
-1. Execute `estrutura_ddl.sql`
-2. Execute `massa_dados_ddl.sql`
-3. Execute `consulta_ddl.sql`
