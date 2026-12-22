@@ -11,6 +11,8 @@ Projeto de banco de dados de uma livraria, feito em dupla na faculdade.
 | `estrutura_ddl.sql` | Criação da estrutura do banco |
 | `massa_dados_ddl.sql` | Dados de exemplo |
 | `consulta_ddl.sql` | Consultas |
+| `Projeto ERP Livraria CLS.docx (3).pdf`| Documentação do projeto | 
+
 
 ## ▶️ Como usar
 
